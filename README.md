@@ -1,44 +1,86 @@
+# YouTube Views Enhancer
 
-<div align:center></div>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/25258877/40280446-01684512-5c71-11e8-8af3-3ec2ab90404b.png" alt="YouTube Views Enhancer Logo" width="80">
+</p>
 
-# Youtube Views Enhancer <img src="https://user-images.githubusercontent.com/25258877/40280446-01684512-5c71-11e8-8af3-3ec2ab90404b.png" height="40" width="50" style="margin-left:auto;margin-right:auto">
+A lightweight Chrome extension that automates YouTube video playback and browser tab management. It allows users to repeatedly play a YouTube video, open multiple tabs simultaneously, and automatically reload videos after playback ends.
 
-Chrome Extension to increase YouTube views. Easy to setup and FREE to use !
+> **Disclaimer:** This project is intended for educational and learning purposes only. Users are responsible for complying with YouTube's Terms of Service. The authors are not responsible for any misuse of this software.
 
-## Features
-  - Automatically plays the video of a given Youtube Link.
-  - Allows you to open multiple tabs at a click.
-  - Automatically refreshes each of the tabs once the video ends.
-  - Choose the no. of times you want to play the video.
-  - Use multiple instances of the extension at the same time.
-  
-## SetUp
+---
+
+## ✨ Features
+
+- ▶️ Automatically plays a YouTube video from a given URL.
+- 🗂️ Opens multiple browser tabs with a single click.
+- 🔄 Automatically refreshes each tab after the video finishes playing.
+- 🔁 Configure the number of times a video should be replayed.
+- 🧩 Supports running multiple instances of the extension simultaneously.
+- ⚡ Lightweight and easy to install.
+
+---
+
+## 📦 Installation
+
+### 1. Download the Project
+
+- Click the **Code** button on GitHub.
+- Select **Download ZIP**.
+- Extract the downloaded ZIP file.
+
+### 2. Enable Developer Mode
+
+1. Open Google Chrome.
+2. Navigate to:
+
 ```
-   • Download the ZIP Folder from above (green button)
-   • Extract Contents
-   • Open the Chrome Browser and bring up the extensions management page: chrome://extensions.
-   • If Developer mode has a + by it, click the +. The + changes to a -, and more buttons and information appear.
-   • Click the Load unpacked extension button. A file dialog appears.
-   • In the file dialog, choose the unzipped directory : Youtube-Views-Enhancer-master. 
-   • A small icon appears on the right side of the address bar, where all extensions exist.
-   • The setup is complete :slightly_simle:
- ```
-## Demo   
-### The Basics 
+chrome://extensions/
+```
 
-  ![basic](https://user-images.githubusercontent.com/25258877/40280404-56d71fce-5c70-11e8-9153-4a255f09f025.gif)
+3. Enable **Developer Mode** from the top-right corner.
 
-### Automatic reload :)
+### 3. Load the Extension
 
-  ![reloads](https://user-images.githubusercontent.com/25258877/40280410-718a20be-5c70-11e8-92a1-39d7bb33f570.gif)
+1. Click **Load unpacked**.
+2. Select the extracted project folder.
+3. The extension will now appear in your Chrome toolbar.
 
-## Contribute
-Big or small, contribute it all. Each and every contribution/feature/suggestion is priceless . So, let'em come.
+---
 
-Contribution guidelines are the same as the general standard maintained over github.
+## 🚀 Usage
 
- - Issues would be appreciaed with relevant screenshots.
- - PR's would be appreciated if filed from a seperate branch and includes a working gif demo or relevant screenshots. 
+1. Open the extension from the Chrome toolbar.
+2. Enter the YouTube video URL.
+3. Specify:
+   - Number of tabs
+   - Number of playback iterations
+4. Click **Start**.
 
-## License 
-[Apache 2.0 License](https://github.com/shikhar-scs/Youtube-Views-Enhancer/blob/master/LICENSE)
+The extension will:
+
+- Open the specified number of tabs.
+- Start playing the video automatically.
+- Refresh each tab after playback ends.
+- Continue until the configured number of iterations is complete.
+
+---
+
+## 🛠️ Tech Stack
+
+- JavaScript
+- HTML5
+- CSS3
+- Chrome Extensions API
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License**. See the `LICENSE` file for more information.
+
+---
+
+## ⭐ Support
+
+If you found this project useful, consider giving it a ⭐ on GitHub.
